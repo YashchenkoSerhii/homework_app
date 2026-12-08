@@ -1,0 +1,7 @@
+Початковий стан: 0 0b0
+Після надання READ і WRITE: 3 0b11
+can_execute: False
+Після вилучення WRITE: 1 0b1
+Після перемикання READ: 0 0b0
+
+Process finished with exit code 0
